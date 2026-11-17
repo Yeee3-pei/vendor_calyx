@@ -44,11 +44,10 @@ ifneq ($(TARGET_DISABLE_EPPE),true)
 $(call enforce-product-packages-exist-internal,$(lastword $(_include_stack)),product_manifest.xml rild Calendar)
 endif
 
-ifeq ($(OFFICIAL_BUILD),true)
-# OTA Updater
+# OTA Updater — always included on this fork: FroggerPro has no official Calyx
+# server, but the app is needed to point at (or later self-host) our own feed.
 PRODUCT_PACKAGES += \
     Updater
-endif
 
 # SetupWizard
 PRODUCT_PACKAGES += \
