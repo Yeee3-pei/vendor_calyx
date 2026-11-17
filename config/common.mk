@@ -128,7 +128,9 @@ PRODUCT_PACKAGES += \
     ExactCalculator \
     Panic \
     CalyxChromium \
-    CalyxWebView
+    CalyxWebView \
+    Glimpse \
+    Seedvault
 
 # Config
 PRODUCT_PACKAGES += \
