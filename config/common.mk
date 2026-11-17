@@ -124,21 +124,14 @@ PRODUCT_PACKAGES += \
     AudioFX \
     AvatarPicker \
     BatteryStatsViewer \
-    Bellis \
-    Camelot \
     Datura \
-    ESpeakNG \
     Etar \
     ExactCalculator \
     Glimpse \
     Panic \
-    Talkback \
     CalyxChromium \
     CalyxWebView \
-    Twelve \
-    Recorder \
-    Seedvault \
-    Ripple
+    Seedvault
 
 # Config
 PRODUCT_PACKAGES += \
