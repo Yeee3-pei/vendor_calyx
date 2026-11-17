@@ -51,8 +51,7 @@ PRODUCT_PACKAGES += \
 
 # SetupWizard
 PRODUCT_PACKAGES += \
-    CalyxSetupWizard \
-    LupinInstaller
+    CalyxSetupWizard
 
 PRODUCT_PRODUCT_PROPERTIES += \
     setupwizard.theme=glif_v4 \
@@ -127,11 +126,9 @@ PRODUCT_PACKAGES += \
     Datura \
     Etar \
     ExactCalculator \
-    Glimpse \
     Panic \
     CalyxChromium \
-    CalyxWebView \
-    Seedvault
+    CalyxWebView
 
 # Config
 PRODUCT_PACKAGES += \
