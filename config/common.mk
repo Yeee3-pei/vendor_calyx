@@ -133,8 +133,8 @@ PRODUCT_PACKAGES += \
     Glimpse \
     Panic \
     Talkback \
-    TrichromeChrome \
-    TrichromeWebView \
+    CalyxChromium \
+    CalyxWebView \
     Twelve \
     Recorder \
     Seedvault \
